@@ -2,6 +2,12 @@
 
 Terraform module aligned with HashiCorp Validated Designs (HVD) to deploy Boundary Enterprise Worker(s) on Microsoft Azure using Azure Virtual Machines. This module is designed to work with the complimentary [Boundary Enterprise Controller HVD on Azure VM](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd) module.
 
+<!-- ## Boundary Architecture
+
+This diagram shows a Boundary deployment with one worker and two sets of Boundary Workers, one for ingress and another for egress. This diagram is coming soon!
+
+![Boundary on Azure](./docs/images/boundary-diagram.png) -->
+
 ## Prerequisites
 
 ### General
@@ -42,7 +48,7 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 1. Create/configure/validate the applicable [prerequisites](#prerequisites).
 
-1. Referencing the [examples](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/) directory, copy the Terraform files from your scenario of choice into an appropriate destination to create your own root Terraform configuration. Populate your own custom values in the __example terraform.tfvars__ provided within the subdirectory of your scenario of choice (example [here](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/main/terraform.tfvars.example)) file and remove the `.example` file extension.
+1. Referencing the [examples](examples/) directory, copy the Terraform files from your scenario of choice into an appropriate destination to create your own root Terraform configuration. Populate your own custom values in the __example terraform.tfvars__ provided within the subdirectory of your scenario of choice (example [here](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/main/terraform.tfvars.example)) file and remove the `.example` file extension.
 
     >📝 Note: The `friendly_name_prefix` variable should be unique for every agent deployment.
 
@@ -72,7 +78,7 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 1. Create/configure/validate the applicable [prerequisites](#prerequisites).
 
-1. Referencing the [examples](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/) directory, copy the Terraform files from your scenario of choice into an appropriate destination to create your own root Terraform configuration. Populate your own custom values in the __example terraform.tfvars__ provided within the subdirectory of your scenario of choice (example [here](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/main/terraform.tfvars.example)) file and remove the `.example` file extension. Set the `hcp_boundary_cluster_id` variable with the Boundary Cluster ID from step 1.
+1. Referencing the [examples](examples/) directory, copy the Terraform files from your scenario of choice into an appropriate destination to create your own root Terraform configuration. Populate your own custom values in the __example terraform.tfvars__ provided within the subdirectory of your scenario of choice (example [here](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/examples/main/terraform.tfvars.example)) file and remove the `.example` file extension. Set the `hcp_boundary_cluster_id` variable with the Boundary Cluster ID from step 1.
 
     >📝 Note: The `friendly_name_prefix` variable should be unique for every agent deployment.
 
@@ -104,10 +110,10 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 Below are links to docs pages related to deployment customizations and day 2 operations of your Boundary Controller instance.
 
-- [Deployment Customizations](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/main/docs/deployment-customizations.md)
-- [Upgrading Boundary version](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/main/docs/boundary-version-upgrades.md)
-- [Updating/modifying Boundary configuration settings](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/main/docs/boundary-config-settings.md)
-- [Deploying in Azure GovCloud](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd/blob/0.3.0/docs/govcloud-deployment.md)
+- [Deployment Customizations](docs/deployment-customizations.md)
+- [Upgrading Boundary version](docs/boundary-version-upgrades.md)
+- [Updating/modifying Boundary configuration settings](docs/boundary-config-settings.md)
+- [Deploying in Azure GovCloud](docs/govcloud-deployment.md)
 
 ## Module support
 
